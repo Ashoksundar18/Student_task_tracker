@@ -1,6 +1,9 @@
-from taskmanager import TaskManager
+import streamlit as st
+from frontend.dashboard import *
 
-manager = TaskManager()
+
+
+
 
 while True:
 
