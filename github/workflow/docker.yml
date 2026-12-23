@@ -24,4 +24,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ashok1845/student-task-tracker:latest
+          tags: ashok1845/student_task_tracker:latest
